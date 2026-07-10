@@ -9,13 +9,15 @@
   ],
   "scripts": {
     "install:all": "npm install",
-    "dev:backend": "npm run dev --workspace=backend",
-    "dev:frontend": "npm run dev --workspace=frontend",
-    "dev:simulator": "npm run start --workspace=simulator",
-    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:simulator\"",
+    "dev:backend": "node init && npm run dev --workspace=backend",
+    "dev:frontend": "node init && npm run dev --workspace=frontend",
+    "dev:simulator": "node init && npm run start --workspace=simulator",
+    "dev": "node init && concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:simulator\"",
     "test:backend": "npm run test --workspace=backend"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2"
+    "concurrently": "^8.2.2",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   }
 }

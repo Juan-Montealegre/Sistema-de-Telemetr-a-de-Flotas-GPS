@@ -5,7 +5,7 @@
   "main": "simulator.js",
   "type": "module",
   "scripts": {
-    "start": "node simulator.js"
+    "start": "node init && node simulator.js"
   },
   "dependencies": {
     "undici": "^6.20.0"
